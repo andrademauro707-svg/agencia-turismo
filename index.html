@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explora Ecuador - Agencia de Turismo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1>🌎 Explora Ecuador</h1>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#paquetes">Paquetes</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Descubre los lugares más increíbles del Ecuador</h2>
+            <p>Vive nuevas experiencias, conoce culturas y disfruta de paisajes únicos.</p>
+            <a href="#destinos" class="btn">Explorar destinos</a>
+        </div>
+    </section>
+
+    <section id="destinos" class="destinos">
+        <h2>Destinos Turísticos</h2>
+        <p>Conoce algunos de los lugares más hermosos de nuestro país.</p>
+
+        <div class="destinos-grid">
+            <article class="destino">
+                <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=600" alt="Islas Galápagos">
+                <h3>Islas Galápagos</h3>
+                <p>Un paraíso natural lleno de biodiversidad.</p>
+            </article>
+
+            <article class="destino">
+                <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600" alt="Montañas y naturaleza">
+                <h3>Amazonía</h3>
+                <p>Explora la selva y descubre su riqueza natural.</p>
+            </article>
+
+            <article class="destino">
+                <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=600" alt="Ciudad y arquitectura">
+                <h3>Quito</h3>
+                <p>Disfruta de historia, cultura y arquitectura.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="paquetes" class="paquetes">
+        <h2>Nuestros Paquetes</h2>
+
+        <div class="paquetes-grid">
+            <article class="paquete">
+                <h3>Paquete Aventura</h3>
+                <p>Excursiones y actividades al aire libre.</p>
+                <strong>Desde $120</strong>
+            </article>
+
+            <article class="paquete">
+                <h3>Paquete Familiar</h3>
+                <p>Vacaciones para disfrutar en familia.</p>
+                <strong>Desde $180</strong>
+            </article>
+
+            <article class="paquete">
+                <h3>Paquete Cultural</h3>
+                <p>Recorridos por lugares históricos.</p>
+                <strong>Desde $90</strong>
+            </article>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <h2>Contáctanos</h2>
+        <p>¿Estás listo para tu próxima aventura?</p>
+
+        <form id="formulario">
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+            <input type="email" id="correo" placeholder="Tu correo electrónico" required>
+            <textarea id="mensaje" placeholder="¿A qué destino deseas viajar?" required></textarea>
+            <button type="submit" class="btn">Enviar solicitud</button>
+        </form>
+        <p id="respuesta"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Explora Ecuador - Agencia de Turismo</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

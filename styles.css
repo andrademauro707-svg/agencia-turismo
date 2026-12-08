@@ -1,0 +1,185 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8fb;
+    color: #203040;
+}
+
+.navbar {
+    background: #123c55;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #79d6cf;
+}
+
+.hero {
+    min-height: 430px;
+    background: linear-gradient(135deg, #087e8b, #123c55);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-content h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #f4b942;
+    color: #123c55;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #ffcf70;
+}
+
+.destinos, .paquetes, .contacto {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.destinos h2, .paquetes h2, .contacto h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.destinos-grid, .paquetes-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.destino, .paquete {
+    background: white;
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.destino:hover, .paquete:hover {
+    transform: translateY(-7px);
+}
+
+.destino img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.destino h3, .paquete h3 {
+    margin: 18px 12px 10px;
+}
+
+.destino p, .paquete p {
+    padding: 0 15px 20px;
+    line-height: 1.5;
+}
+
+.paquetes {
+    background: #e3f1f4;
+}
+
+.paquete {
+    padding: 25px 10px;
+}
+
+.paquete strong {
+    display: block;
+    color: #087e8b;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.contacto form {
+    max-width: 500px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contacto input, .contacto textarea {
+    padding: 14px;
+    border: 1px solid #bdcbd3;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.contacto textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#respuesta {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+footer {
+    background: #123c55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-content h2 {
+        font-size: 29px;
+    }
+}
